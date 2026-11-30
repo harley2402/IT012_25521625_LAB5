@@ -2,7 +2,7 @@
 # MSSV: 25521625
 # Ma nguon 5 -- bao cao ca nam (du lieu va main)
 .data
-reading: .word 950, 1095, 1205, 1345, 1510, 1715, 1955
+reading: .word 1000, 1095, 1205, 1345, 1510, 1715, 1955
          .word 2210, 2440, 2625, 2775, 2895, 2995
 m1:  .asciiz "Thang "
 m2:  .asciiz ": "
