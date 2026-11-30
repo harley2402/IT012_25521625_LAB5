@@ -1,4 +1,4 @@
-# Ho va ten : Nguyen Tien Tai
+# Ho va ten : Nguyen Tien Tai.
 # MSSV: 25521625
 # Ma nguon MR - De quy
 .data
