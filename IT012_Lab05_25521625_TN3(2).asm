@@ -1,3 +1,5 @@
+# Ho va ten : Nguyen Tien Tai
+# MSSV: 25521625
 # Ma nguon 5 -- bao cao ca nam (du lieu va main)
 .data
 reading: .word 950, 1095, 1205, 1345, 1510, 1715, 1955
