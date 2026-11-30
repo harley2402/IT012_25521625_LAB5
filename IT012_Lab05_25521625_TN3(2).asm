@@ -1,4 +1,4 @@
-# Ho va ten : Nguyen Tien Tai.
+# Ho va ten : Nguyen Tien Tai
 # MSSV: 25521625
 # Ma nguon 5 -- bao cao ca nam (du lieu va main)
 .data
